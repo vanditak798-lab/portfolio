@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aroma & Co. | Premium Artisanal Coffee Roastery & Baristas. Explore single-origin beans, find your perfect blend with our interactive quiz, or book a tasting session.">
+  <meta name="keywords" content="Coffee Portfolio, Coffee Roastery, Barista, Espresso, Single Origin, Coffee Tasting, San Francisco Coffee">
+  <meta name="author" content="Aroma & Co.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aroma & Co. | Premium Craft Coffee Roastery">
+  <meta property="og:description" content="Artisanal micro-roasting, interactive blend matching, and premium barista tasting sessions.">
+  <meta property="og:image" content="/static/assets/coffee_hero.png">
+
+  <title>Aroma & Co. | Premium Coffee Portfolio & Craft Roasters</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+  <!-- Background Ambient Glow Blobs -->
+  <div class="glow-wrapper">
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+    <div class="glow-blob glow-blob-3"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-glass" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand text-gradient-crema" href="#home">
+        <i class="bi bi-cup-hot-fill me-2"></i>AROMA & CO.
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#craft">Our Craft</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#catalog">Roast Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#matchmaker">Brew Matchmaker</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#journey">Journey</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#booking">Book Tasting</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Intro text -->
+        <div class="col-lg-6 text-start reveal">
+          <div class="hero-subtitle">
+            <i class="bi bi-star-fill text-gradient-crema me-2"></i> Artisanal Micro-Roasters
+          </div>
+          <h1 class="hero-title">
+            Crafting Liquid Poetry,<br>
+            One <span class="text-gradient-crema">Bean</span> at a Time
+          </h1>
+          <p class="hero-description">
+            Welcome to Aroma & Co. We travel the globe to source direct-trade, organic green beans, micro-roasting them to perfection in San Francisco to release their native floral, fruity, and chocolate notes.
+          </p>
+          <div class="d-flex flex-sm-row flex-column gap-3">
+            <a href="#matchmaker" class="btn btn-coffee btn-coffee-primary">
+              Find Your Match <i class="bi bi-compass"></i>
+            </a>
+            <a href="#booking" class="btn btn-coffee btn-coffee-secondary">
+              Book a Session <i class="bi bi-calendar-check"></i>
+            </a>
+          </div>
+        </div>
+        <!-- Hero presentation image -->
+        <div class="col-lg-6 text-center reveal">
+          <div class="hero-img-container">
+            <div class="hero-img-bg"></div>
+            <div class="hero-img-wrapper">
+              <img src="/static/assets/coffee_hero.png" alt="Pouring hot espresso in porcelain cup">
+            </div>
+            <!-- Floating Badge 1 -->
+            <div class="floating-badge badge-1">
+              <div class="info-icon-coffee bg-opacity-25" style="background: rgba(212, 163, 115, 0.2); width: 38px; height: 38px; border-radius: 8px;">
+                <i class="bi bi-shield-check text-gradient-crema" style="font-size: 1.15rem;"></i>
+              </div>
+              <div class="text-start">
+                <div class="fw-bold text-white small">100% Organic</div>
+                <div class="text-muted small" style="font-size: 0.75rem;">Certified Crops</div>
+              </div>
+            </div>
+            <!-- Floating Badge 2 -->
+            <div class="floating-badge badge-2">
+              <div class="info-icon-coffee bg-opacity-25" style="background: rgba(231, 111, 81, 0.2); width: 38px; height: 38px; border-radius: 8px;">
+                <i class="bi bi-globe text-gradient-roast" style="font-size: 1.15rem;"></i>
+              </div>
+              <div class="text-start">
+                <div class="fw-bold text-white small">Direct Trade</div>
+                <div class="text-muted small" style="font-size: 0.75rem;">Ethically Sourced</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Our Craft Section -->
+  <section class="craft-section" id="craft">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Roasting details description -->
+        <div class="col-lg-6 mb-5 mb-lg-0 reveal reveal-left">
+          <div class="glass-coffee-card p-5 h-100 position-relative">
+            <!-- Steam Animation overlay -->
+            <div class="steam-container">
+              <div class="steam-line"></div>
+              <div class="steam-line"></div>
+              <div class="steam-line"></div>
+            </div>
+            
+            <h2 class="section-title text-gradient-crema">The Roasting Art</h2>
+            <p class="mt-3 text-secondary">
+              At Aroma & Co., roasting is not a mechanical process; it is a sensory symphony. We custom-profile each batch of coffee beans. By monitoring humidity, drum spin, and exact cracking temperatures, we roast to highlight the specific terroir of each region.
+            </p>
+            <p class="text-secondary">
+              Whether you prefer the crisp citrus acidity of a light-roasted Ethiopian single-origin, the balanced hazelnut notes of our signature medium blend, or the bold dark body of a dark Sumatra roast, we ensure absolute peak freshness.
+            </p>
+            <hr class="my-4 border-secondary opacity-15">
+            <div class="row text-start g-3">
+              <div class="col-sm-6">
+                <span class="text-muted small d-block">Workshop Address</span>
+                <strong class="text-white">452 Brew Lane, San Francisco</strong>
+              </div>
+              <div class="col-sm-6">
+                <span class="text-muted small d-block">Direct Contact</span>
+                <strong class="text-white">craft@aromaandco.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Roastery statistics/factors -->
+        <div class="col-lg-6 reveal reveal-right">
+          <div class="ps-lg-4">
+            <h2 class="section-title text-gradient-roast">Our Roasting Factors</h2>
+            <p class="text-secondary">
+              We focus on micro-batches to guarantee every bag displays rich aroma and complex taste profiles.
+            </p>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="fw-semibold">Acidity Tuning & Cleanliness</span>
+                <span class="text-gradient-crema fw-bold">92%</span>
+              </div>
+              <div class="progress-bar-custom">
+                <div class="progress-fill" data-progress="92%"></div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="fw-semibold">Roast Profile Precision (Time & Temp)</span>
+                <span class="text-gradient-crema fw-bold">96%</span>
+              </div>
+              <div class="progress-bar-custom">
+                <div class="progress-fill" data-progress="96%"></div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between mb-1">
+                <span class="fw-semibold">Direct Trade Farmer Premium Share</span>
+                <span class="text-gradient-crema fw-bold">100%</span>
+              </div>
+              <div class="progress-bar-custom">
+                <div class="progress-fill" data-progress="100%"></div>
+              </div>
+            </div>
+
+            <h5 class="mt-4 mb-3">Sourcing Origins</h5>
+            <div class="skills-grid">
+              <div class="skill-tag">Ethiopia</div>
+              <div class="skill-tag">Colombia</div>
+              <div class="skill-tag">Sumatra</div>
+              <div class="skill-tag">Costa Rica</div>
+              <div class="skill-tag">Kenya</div>
+              <div class="skill-tag">Brazil</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roast Catalog (Portfolio) Section -->
+  <section class="catalog-section" id="catalog">
+    <div class="container text-center">
+      <h2 class="section-title text-gradient-crema reveal">Our Craft Roasts</h2>
+      <p class="section-subtitle reveal">
+        Explore our curated portfolio of premium roasts, categorized by origin and blending profiles.
+      </p>
+
+      <!-- Category filters -->
+      <div class="filter-btn-group reveal">
+        <button class="filter-btn active" data-filter="all">All Coffees</button>
+        <button class="filter-btn" data-filter="singleorigin">Single Origin</button>
+        <button class="filter-btn" data-filter="blend">Signature Blends</button>
+        <button class="filter-btn" data-filter="coldbrew">Specialty Cold Brew</button>
+      </div>
+
+      <!-- Catalog Grid -->
+      <div class="row g-4 text-start" id="catalogGrid">
+        <!-- Coffee Roast 1 -->
+        <div class="col-lg-4 col-md-6 catalog-item reveal" data-category="singleorigin">
+          <div class="glass-coffee-card p-3 catalog-card">
+            <div class="catalog-img-wrapper">
+              <img src="/static/assets/coffee_light.png" alt="Single-origin light roast Ethiopian beans">
+              <div class="catalog-overlay">
+                <a href="#" class="catalog-overlay-btn" data-bs-toggle="modal" data-bs-target="#coffee1Modal" title="View Details">
+                  <i class="bi bi-eye"></i>
+                </a>
+              </div>
+            </div>
+            <div class="p-3">
+              <span class="text-muted small">Single Origin | Light Roast</span>
+              <h4 class="mt-1">Ethiopian Yirgacheffe</h4>
+              <p class="text-secondary small mt-2">
+                A bright, tea-like body with floral jasmine notes, sparkling citrus acidity, and a crisp honey finish.
+              </p>
+              <div class="d-flex gap-2 mt-3">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Jasmine</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Citrus</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Washed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coffee Roast 2 -->
+        <div class="col-lg-4 col-md-6 catalog-item reveal" data-category="blend">
+          <div class="glass-coffee-card p-3 catalog-card">
+            <div class="catalog-img-wrapper">
+              <img src="/static/assets/coffee_medium.png" alt="Rich crema flowing from medium roast espresso">
+              <div class="catalog-overlay">
+                <a href="#" class="catalog-overlay-btn" data-bs-toggle="modal" data-bs-target="#coffee2Modal" title="View Details">
+                  <i class="bi bi-eye"></i>
+                </a>
+              </div>
+            </div>
+            <div class="p-3">
+              <span class="text-muted small">Signature Blend | Medium Roast</span>
+              <h4 class="mt-1">Crema Gold Espresso</h4>
+              <p class="text-secondary small mt-2">
+                Our flagship espresso blend. Thick syrup crema with sweet notes of milk chocolate, toasted hazelnut, and caramel.
+              </p>
+              <div class="d-flex gap-2 mt-3">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Chocolate</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Caramel</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Espresso</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coffee Roast 3 -->
+        <div class="col-lg-4 col-md-6 catalog-item reveal" data-category="coldbrew">
+          <div class="glass-coffee-card p-3 catalog-card">
+            <div class="catalog-img-wrapper">
+              <img src="/static/assets/coffee_dark.png" alt="Dark roasted beans and cold brew bottle">
+              <div class="catalog-overlay">
+                <a href="#" class="catalog-overlay-btn" data-bs-toggle="modal" data-bs-target="#coffee3Modal" title="View Details">
+                  <i class="bi bi-eye"></i>
+                </a>
+              </div>
+            </div>
+            <div class="p-3">
+              <span class="text-muted small">Specialty | Dark Roast</span>
+              <h4 class="mt-1">Black Amber Nitro</h4>
+              <p class="text-secondary small mt-2">
+                Bold, rich, and smokey. Steeped for 20 hours and nitrogen-infused for a silky, Guinness-like dark body.
+              </p>
+              <div class="d-flex gap-2 mt-3">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Cocoa</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Smoky</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Nitro</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brew Matchmaker Quiz Section -->
+  <section class="quiz-section" id="matchmaker">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title text-gradient-crema reveal">Brew Matchmaker</h2>
+        <p class="section-subtitle reveal">
+          Confused which bean fits your flavor palette? Answer our 3-step quiz to find your recommended blend.
+        </p>
+      </div>
+
+      <div class="glass-coffee-card p-5 quiz-card reveal">
+        <!-- Quiz progress slider -->
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill" id="quizProgress"></div>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="quiz-slide active" data-step="1">
+          <h4 class="text-center mb-4">1. How do you prefer the strength & body of your coffee?</h4>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q1" id="q1a" value="light" checked>
+              <label for="q1a" class="quiz-option-label">
+                <i class="bi bi-sun quiz-option-icon"></i>
+                <h5>Light & Bright</h5>
+                <p class="text-secondary small mb-0">Delicate tea-like body, crisp acidity</p>
+              </label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q1" id="q1b" value="heavy">
+              <label for="q1b" class="quiz-option-label">
+                <i class="bi bi-moon-stars quiz-option-icon"></i>
+                <h5>Bold & Rich</h5>
+                <p class="text-secondary small mb-0">Thick syrupy body, heavy mouthfeel</p>
+              </label>
+            </div>
+          </div>
+          <div class="text-end">
+            <button class="btn btn-coffee btn-coffee-primary next-step-btn">Next Step <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="quiz-slide" data-step="2">
+          <h4 class="text-center mb-4">2. Which flavor nodes speak to your taste buds?</h4>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q2" id="q2a" value="fruity" checked>
+              <label for="q2a" class="quiz-option-label">
+                <i class="bi bi-flower1 quiz-option-icon"></i>
+                <h5>Floral & Fruity</h5>
+                <p class="text-secondary small mb-0">Citrus, jasmine, berries, stone fruits</p>
+              </label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q2" id="q2b" value="chocolaty">
+              <label for="q2b" class="quiz-option-label">
+                <i class="bi bi-cup-hot quiz-option-icon"></i>
+                <h5>Sweet & Chocolatey</h5>
+                <p class="text-secondary small mb-0">Milk chocolate, caramel, roasted nuts</p>
+              </label>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between">
+            <button class="btn btn-coffee btn-coffee-secondary prev-step-btn"><i class="bi bi-arrow-left"></i> Back</button>
+            <button class="btn btn-coffee btn-coffee-primary next-step-btn">Next Step <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="quiz-slide" data-step="3">
+          <h4 class="text-center mb-4">3. What is your primary brewing equipment?</h4>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q3" id="q3a" value="filter" checked>
+              <label for="q3a" class="quiz-option-label">
+                <i class="bi bi-filter quiz-option-icon"></i>
+                <h5>Filter / Drip</h5>
+                <p class="text-secondary small mb-0">V60, Chemex, French Press, Aeropress</p>
+              </label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q3" id="q3b" value="espresso">
+              <label for="q3b" class="quiz-option-label">
+                <i class="bi bi-steam quiz-option-icon"></i>
+                <h5>Espresso / Moka</h5>
+                <p class="text-secondary small mb-0">Espresso machine, stovetop brewer, milk drinks</p>
+              </label>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between">
+            <button class="btn btn-coffee btn-coffee-secondary prev-step-btn"><i class="bi bi-arrow-left"></i> Back</button>
+            <button class="btn btn-coffee btn-coffee-primary" id="btnQuizSubmit">Calculate Match <i class="bi bi-check-circle"></i></button>
+          </div>
+        </div>
+
+        <!-- Recommendation Slide -->
+        <div class="quiz-slide" data-step="4" id="quizResultSlide">
+          <h4 class="text-center mb-4 text-gradient-crema">Your Coffee Match!</h4>
+          <div id="quizResultPlaceholder">
+            <!-- Populated via Javascript -->
+          </div>
+          <div class="text-center mt-4">
+            <button class="btn btn-coffee btn-coffee-secondary" id="btnQuizReset"><i class="bi bi-arrow-counterclockwise"></i> Retake Quiz</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bean Sourcing Timeline Section -->
+  <section class="timeline-section" id="journey">
+    <div class="container text-center">
+      <h2 class="section-title text-gradient-crema reveal">The Sourcing Journey</h2>
+      <p class="section-subtitle reveal">
+        We map every step of the coffee chain to ensure ecological sustainability and taste transparency.
+      </p>
+
+      <div class="timeline-container">
+        <!-- Timeline Step 1 -->
+        <div class="timeline-item timeline-item-left reveal reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-coffee-card p-4 text-start">
+            <span class="timeline-step">Step 01</span>
+            <h4>Ethical Sourcing</h4>
+            <h6 class="text-gradient-crema">Direct Trade & Organic Farms</h6>
+            <p class="text-secondary mt-2 mb-0">
+              We buy directly from farmers in high-altitude regions. By paying 30%+ above fair-trade standard rates, we support environmental protection and sustainable harvest methods.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Step 2 -->
+        <div class="timeline-item timeline-item-right reveal reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-coffee-card p-4 text-start">
+            <span class="timeline-step">Step 02</span>
+            <h4>Artisanal Profiling</h4>
+            <h6 class="text-gradient-roast">Micro-Batch Roasting</h6>
+            <p class="text-secondary mt-2 mb-0">
+              Every bean origin has a profile map. We monitor humidity and drum temperatures, roasting in small 12kg batches to unlock distinct flavor characteristics.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Step 3 -->
+        <div class="timeline-item timeline-item-left reveal reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-coffee-card p-4 text-start">
+            <span class="timeline-step">Step 03</span>
+            <h4>Nitrogen Flush</h4>
+            <h6 class="text-gradient-crema">Freshness Locking</h6>
+            <p class="text-secondary mt-2 mb-0">
+              Oxidation is the enemy of taste. We package all coffee bags using nitrogen-purged equipment within 2 hours of roasting, keeping the flavors locked in.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Step 4 -->
+        <div class="timeline-item timeline-item-right reveal reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-coffee-card p-4 text-start">
+            <span class="timeline-step">Step 04</span>
+            <h4>Sensory Brewing</h4>
+            <h6 class="text-gradient-roast">Precision Pouring</h6>
+            <p class="text-secondary mt-2 mb-0">
+              Grind size, water temperature, and flow ratios dictate the taste extraction. We calibrating and test our recipes daily to provide pure liquid gold.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking / Reservation Section -->
+  <section class="booking-section" id="booking">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title text-gradient-crema reveal">Book a Tasting Session</h2>
+        <p class="section-subtitle reveal">
+          Join our master baristas for a sensory roasting demo, tasting session, or brewing workshop.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Details Card -->
+        <div class="col-lg-5 reveal reveal-left">
+          <div class="d-flex flex-column gap-3 h-100">
+            <!-- Box 1 -->
+            <div class="glass-coffee-card info-box-coffee">
+              <div class="info-icon-coffee">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div>
+                <span class="text-muted small d-block">Opening Hours</span>
+                <strong class="text-white">Mon - Sun: 7:00 AM - 6:00 PM</strong>
+              </div>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="glass-coffee-card info-box-coffee">
+              <div class="info-icon-coffee">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <span class="text-muted small d-block">Location</span>
+                <strong class="text-white">452 Brew Lane, San Francisco, CA</strong>
+              </div>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="glass-coffee-card info-box-coffee">
+              <div class="info-icon-coffee">
+                <i class="bi bi-envelope-open-fill"></i>
+              </div>
+              <div>
+                <span class="text-muted small d-block">Booking / Catering Email</span>
+                <strong class="text-white">booking@aromaandco.com</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="col-lg-7 reveal reveal-right">
+          <div class="glass-coffee-card p-5">
+            <form id="bookingForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="bookName" class="form-label small text-muted">Full Name</label>
+                  <input type="text" class="form-control form-control-coffee" id="bookName" placeholder="Jane Doe" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookEmail" class="form-label small text-muted">Email Address</label>
+                  <input type="email" class="form-control form-control-coffee" id="bookEmail" placeholder="jane@example.com" required>
+                  <div class="invalid-feedback">Please provide a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookDate" class="form-label small text-muted">Select Date</label>
+                  <input type="date" class="form-control form-control-coffee" id="bookDate" required>
+                  <div class="invalid-feedback">Please choose a session date.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookSessionType" class="form-label small text-muted">Session Type</label>
+                  <select class="form-select form-control-coffee" id="bookSessionType" required>
+                    <option value="" disabled selected>Choose a Workshop</option>
+                    <option value="tasting">Sensory Tasting Flight ($35/person)</option>
+                    <option value="roasting">Micro-Roasting Masterclass ($60/person)</option>
+                    <option value="latteart">Latte Art Workshop ($50/person)</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a workshop type.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookGuests" class="form-label small text-muted">Number of Guests</label>
+                  <input type="number" class="form-control form-control-coffee" id="bookGuests" min="1" max="10" placeholder="2" required>
+                  <div class="invalid-feedback">Please choose guests between 1 and 10.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookTime" class="form-label small text-muted">Time Slot</label>
+                  <select class="form-select form-control-coffee" id="bookTime" required>
+                    <option value="" disabled selected>Select Time</option>
+                    <option value="morning">Morning (9:00 AM)</option>
+                    <option value="midday">Midday (12:30 PM)</option>
+                    <option value="afternoon">Afternoon (3:30 PM)</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a session time.</div>
+                </div>
+                <div class="col-12">
+                  <label for="bookNotes" class="form-label small text-muted">Special Preferences / Dietary Requirements</label>
+                  <textarea class="form-control form-control-coffee" id="bookNotes" rows="3" placeholder="Tell us about food allergies or specific preferences..."></textarea>
+                </div>
+                <div class="col-12 mt-4 text-end">
+                  <button type="submit" class="btn btn-coffee btn-coffee-primary" id="btnBookSubmit">
+                    Request Booking <i class="bi bi-send-fill"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+            <!-- Success Message -->
+            <div class="alert alert-success d-none mt-3 glass-coffee-card text-success" id="bookingSuccess" role="alert">
+              <i class="bi bi-check-circle-fill me-2"></i> Booking Request Sent! Our baristas will email confirmation details shortly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <div class="mb-4">
+        <a class="navbar-brand text-white fw-bold fs-4" href="#home">
+          <span class="text-gradient-crema"><i class="bi bi-cup-hot-fill me-2"></i>AROMA & CO.</span>
+        </a>
+      </div>
+      <p class="mb-4">Direct trade specialty coffee roasters dedicated to the perfect cup.</p>
+
+      <!-- Socials -->
+      <div class="mb-4">
+        <a href="https://instagram.com" target="_blank" class="footer-social-link" aria-label="Instagram Profile">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" class="footer-social-link" aria-label="Facebook Profile">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" class="footer-social-link" aria-label="YouTube Channel">
+          <i class="bi bi-youtube"></i>
+        </a>
+        <a href="https://pinterest.com" target="_blank" class="footer-social-link" aria-label="Pinterest Page">
+          <i class="bi bi-pinterest"></i>
+        </a>
+      </div>
+
+      <hr class="my-4 border-secondary opacity-15">
+      <p class="small text-muted mb-0">
+        &copy; 2026 Aroma & Co. All Rights Reserved. Crafted with <i class="bi bi-heart-fill text-danger text-gradient-crema"></i> using Bootstrap 5 and Javascript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- COFFEE PRODUCT DETAILS MODALS -->
+  <!-- Coffee Modal 1 -->
+  <div class="modal fade" id="coffee1Modal" tabindex="-1" aria-labelledby="coffee1ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-content-glass">
+        <div class="modal-header">
+          <h5 class="modal-title" id="coffee1ModalLabel">Ethiopian Yirgacheffe Details</h5>
+          <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <img src="/static/assets/coffee_light.png" class="img-fluid rounded-4 border border-secondary border-opacity-10" alt="Ethiopian Yirgacheffe beans">
+            </div>
+            <div class="col-md-6">
+              <h5 class="text-gradient-crema">Single Origin Profile</h5>
+              <p class="text-secondary small">
+                Yirgacheffe coffee is famous for its clean, floral aromas. Sourced from the Gedeo zone at altitudes exceeding 1,900 meters, these wet-processed beans showcase the purity of light-roasting.
+              </p>
+              <h6 class="text-gradient-roast mt-3">Sensory Breakdown</h6>
+              <ul class="text-secondary small ps-3">
+                <li><strong>Acidity:</strong> High, sparkling lemon-citrus notes.</li>
+                <li><strong>Body:</strong> Light, delicate tea-like mouthfeel.</li>
+                <li><strong>Tasting Elements:</strong> Sweet Jasmine, Citrus Zest, and Wild Honey.</li>
+              </ul>
+              <h6 class="mt-3">Roast & Processing Details</h6>
+              <div class="d-flex flex-wrap gap-1 mt-2">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Light Roast</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Washed Process</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Altitude: 1900m-2200m</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Best for: Pour-over/V60</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <div class="small text-muted">Origin: Gedeo Zone, Ethiopia</div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-sm btn-custom btn-coffee-secondary py-2 px-3" data-bs-dismiss="modal">Close</button>
+            <a href="#booking" class="btn btn-sm btn-custom btn-coffee-primary py-2 px-3" data-bs-dismiss="modal">Book Tasting Session</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coffee Modal 2 -->
+  <div class="modal fade" id="coffee2Modal" tabindex="-1" aria-labelledby="coffee2ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-content-glass">
+        <div class="modal-header">
+          <h5 class="modal-title" id="coffee2ModalLabel">Crema Gold Espresso Details</h5>
+          <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <img src="/static/assets/coffee_medium.png" class="img-fluid rounded-4 border border-secondary border-opacity-10" alt="Espresso extraction Crema Gold">
+            </div>
+            <div class="col-md-6">
+              <h5 class="text-gradient-crema">Signature Blend Profile</h5>
+              <p class="text-secondary small">
+                Crema Gold is a carefully calibrated blend of washed Colombian Excelso and natural Brazilian Cerrado beans. Roasted to a medium level, it provides high sweetness and full mouthfeel, ideal for espresso.
+              </p>
+              <h6 class="text-gradient-roast mt-3">Sensory Breakdown</h6>
+              <ul class="text-secondary small ps-3">
+                <li><strong>Acidity:</strong> Medium-low, balanced and sweet.</li>
+                <li><strong>Body:</strong> Full, heavy syrupy texture.</li>
+                <li><strong>Tasting Elements:</strong> Toasted Hazelnut, Milk Chocolate, and Caramelized Sugars.</li>
+              </ul>
+              <h6 class="mt-3">Roast & Processing Details</h6>
+              <div class="d-flex flex-wrap gap-1 mt-2">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Medium Roast</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Washed & Natural Blend</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Origins: Colombia/Brazil</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Best for: Espresso/Latte</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <div class="small text-muted">House Signature Blend</div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-sm btn-custom btn-coffee-secondary py-2 px-3" data-bs-dismiss="modal">Close</button>
+            <a href="#booking" class="btn btn-sm btn-custom btn-coffee-primary py-2 px-3" data-bs-dismiss="modal">Book Tasting Session</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coffee Modal 3 -->
+  <div class="modal fade" id="coffee3Modal" tabindex="-1" aria-labelledby="coffee3ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-content-glass">
+        <div class="modal-header">
+          <h5 class="modal-title" id="coffee3ModalLabel">Black Amber Nitro Details</h5>
+          <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <img src="/static/assets/coffee_dark.png" class="img-fluid rounded-4 border border-secondary border-opacity-10" alt="Black Amber Nitro cold brew">
+            </div>
+            <div class="col-md-6">
+              <h5 class="text-gradient-crema">Nitro Special Profile</h5>
+              <p class="text-secondary small">
+                Using deep dark roast Sumatra Mandheling beans, we cold-steep in oxygen-free tanks for 20 hours. We then infuse the concentrated cold brew with pressurized nitrogen gas to yield a creamy head and thick mouthfeel.
+              </p>
+              <h6 class="text-gradient-roast mt-3">Sensory Breakdown</h6>
+              <ul class="text-secondary small ps-3">
+                <li><strong>Acidity:</strong> Low, completely smooth.</li>
+                <li><strong>Body:</strong> Extremely thick, creamy and heavy.</li>
+                <li><strong>Tasting Elements:</strong> Bitter-Sweet Dark Cocoa, Molasses, and Smokey Oak.</li>
+              </ul>
+              <h6 class="mt-3">Roast & Processing Details</h6>
+              <div class="d-flex flex-wrap gap-1 mt-2">
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Dark Roast</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Wet-hulled Sumatra beans</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">20-hour Cold steep</span>
+                <span class="badge bg-secondary bg-opacity-25 text-white" style="font-size: 0.75rem;">Infusion: Pressurized Nitrogen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <div class="small text-muted">Specialty Cold Brew</div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-sm btn-custom btn-coffee-secondary py-2 px-3" data-bs-dismiss="modal">Close</button>
+            <a href="#booking" class="btn btn-sm btn-custom btn-coffee-primary py-2 px-3" data-bs-dismiss="modal">Book Tasting Session</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
